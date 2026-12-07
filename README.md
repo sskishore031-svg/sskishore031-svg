@@ -1,12 +1,8 @@
-<!-- Animated Futuristic Hero Banner -->
+<!-- Dynamic Hero Header & Typing Terminal -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:FF5500,100:FF9900&height=230&section=header&text=KISHORE%20S&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%E2%80%A2%20Android%20%26%20AI%20Architect&descAlignY=58&descSize=17" width="100%" />
-</div>
-
-<!-- Dynamic Typing Terminal Subtitle -->
-<div align="center">
+  <h1>⚡ KISHORE S</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=900&color=FF6B00&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=70&lines=%3E+Architecting+SYNAPSE+AI+%E2%80%94+Cross-Platform+Learning+Ecosystem;%3E+React+%2B+Kotlin+%2B+PHP+%2B+MySQL+%7C+Gemini+%26+Groq+LLM+Pipelines" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=900&color=FF6B00&center=true&vCenter=true&multiline=true&repeat=true&width=740&height=70&lines=%3E+Architecting+SYNAPSE+AI+%E2%80%94+Cross-Platform+Study+Companion;%3E+React+%2B+Kotlin+%2B+PHP+%2B+MySQL+%7C+Groq+LLM+%26+OCR+Pipelines" alt="Typing SVG" />
   </a>
 </div>
 
@@ -26,7 +22,7 @@
       <h3>⚡ Engineering Identity</h3>
       <ul>
         <li>🔭 <b>Flagship Build:</b> Developing <b>SYNAPSE AI</b> — an AI-powered Study & Placement Companion with <b>Snap-to-Study Pack</b> (OCR/PDF to Summary, Flashcards & MCQs) and real-time Web ↔ Android sync.</li>
-        <li>🧠 <b>AI & Systems:</b> Designing low-latency LLM workflows using <b>Gemini API, Groq, and local Ollama</b> inference.</li>
+        <li>🧠 <b>AI & Systems:</b> Designing ultra-fast LLM workflows using <b>Groq API</b>, client-side <b>OCR</b>, and local <b>Ollama</b> inference.</li>
         <li>📱 <b>Cross-Platform:</b> Building responsive <b>React + TypeScript</b> web apps and native <b>Android (Kotlin)</b> mobile clients backed by <b>PHP & MySQL</b>.</li>
         <li>🎯 <b>Core CS:</b> Data Structures & Algorithms, Operating Systems, Computer Networks, Java, Python & C.</li>
       </ul>
@@ -44,6 +40,6 @@
     "React", "Kotlin", "PHP",
     "MySQL", "Python", "Java"
   ],
-  "aiEngines": ["Gemini", "Groq", "Ollama"],
+  "aiEngines": ["Groq", "Ollama", "Tesseract OCR"],
   "interests": ["Chess", "Photography", "PC Tech"]
 }
